@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Sticky</title>
+        <style>
+            body {
+                height: 200vh;
+            }
+
+            div {
+                padding: 20px;
+                background: lightgreen;
+                border: 2px solid black;
+                margin-bottom: 20px;
+            }
+
+            .sticky {
+                position: sticky;
+                top: 20px;
+                z-index: 1;
+                background: lightcoral;
+            }
+        </style>
+    </head>
+    <body>
+        <h2>Position #5: Sticky</h2>
+
+        <div>Box 1</div>
+        <div>Box 2</div>
+        <div>Box 3</div>
+        <div class="sticky">Box 4 (Sticky)</div>
+        <div>Box 5</div>
+        <div>Box 6</div>
+        <div>Box 7</div>
+        <div>Box 8</div>
+        <div>Box 9</div>
+        <div>Box 10</div>
+    </body>
+</html>
