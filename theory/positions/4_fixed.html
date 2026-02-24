@@ -4,6 +4,12 @@
         <meta charset="UTF-8">
         <title>Fixed</title>
         <style>
+            /*
+            • Élément relatif à la fenêtre
+            • Ne bouge pas même en scrollant
+            • En dehors du flow du document
+            */
+
             body {
                 height: 200vh;
             }
@@ -11,16 +17,18 @@
             div {
                 width: 120px;
                 height: 120px;
-                background: lightblue;
+                margin: 10px;
+                background: darkolivegreen;
                 border: 2px solid black;
-                margin: 20px;
+                color: white;
             }
 
             .fixed {
                 position: fixed;
-                top: 100px;
-                left: 200px;
-                background: lightcoral;
+                top: 90px;
+                left: 90px;
+                margin: 0px;
+                background: darkslateblue;
             }
         </style>
     </head>
@@ -28,7 +36,14 @@
     <body>
         <h2>Position #4: Fixed</h2>
 
-        <div>Normal Box</div>
+        <div>Box 1</div>
+        <div>Box 2</div>
+        <div>Box 3</div>
         <div class="fixed">Fixed Box</div>
+        <div>Box 4</div>
+        <div>Box 5</div>
+        <div>Box 6</div>
+        <div>Box 7</div>
+        <div>Box 8</div>
     </body>
 </html>

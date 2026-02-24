@@ -3,18 +3,26 @@
     <head>
         <meta charset="UTF-8">
         <title>Sticky</title>
-        <style>  
+        <style>
+            /*
+            • Un mélange de 'relative' et 'fixed'
+            • Devient 'fixed' quand il arrive au top de la fenêtre
+            • Attribut 'top' nécéssaire
+            */
+
             body {
                 height: 200vh;
             }
 
             div {
-                padding: 20px;
+                width: 200px;
+                height: 120px;
+                margin: 10px;
                 background: lightgreen;
                 border: 2px solid black;
-                margin-bottom: 20px;
             }
 
+            
             .sticky {
                 position: sticky;
                 top: 20px;
